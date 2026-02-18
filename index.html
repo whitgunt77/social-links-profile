@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    :root {
+      --primary-green: hsl(75, 94%, 57%);
+      --primary-green-hover: hsl(75, 94%, 43%);
+      --primary-white: hsl(0, 0%, 100%);
+      --gray-700: hsl(0, 0%, 20%);
+      --gray-800: hsl(0, 0%, 12%);
+      --gray-900: hsl(0, 0%, 8%);
+
+      --font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: var(--gray-900);
+      font-family: var(--font-family);
+    }
+
+    .container {
+      background-color: var(--gray-900);
+    }
+
+    .profile-card {
+      background-color: var(--gray-800);
+      width: 250px;
+      margin: 5rem auto;
+      padding: 2rem;
+      border-radius: 0.5rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin-top: 1rem;
+      margin: 0 auto;
+      display: block;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .name {
+      color: var(--primary-white);
+      text-align: center;
+      margin-top: 2rem;
+      margin-bottom: 5px;
+      font-size: 24px;
+    }
+
+    .location {
+      color: var(--primary-green);
+      text-align: center;
+      margin-top: 0;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .bio-quote {
+      color: var(--primary-white);
+      text-align: center;
+      font-size: 14px;
+      margin-top: 1.75rem;
+    }
+
+    .social-link-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .social-link-btn {
+      background-color: var(--gray-700);
+      color: var(--primary-white);
+      padding: 0.75rem;
+      text-decoration: none;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .social-link-btn:active {
+      background-color: var(--primary-green-hover);
+      color: var(--gray-900);
+    }
+
+    .social-link-btn:hover {
+      background-color: var(--primary-green);
+      color: var(--gray-900);
+    }
+
+    footer {
+      color: var(--primary-white);
+      font-size: 12px;
+      text-align: center;
+    }
+
+    footer p a {
+      color: var(--primary-green);
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <div class="profile-card">
+      <img src="./assets/images/avatar-jessica.jpeg" alt="Jessica Avatar Image" class="avatar" />
+
+      <h2 class="name">Jessica Randall</h2>
+      <p class="location">London, United Kingdom</p>
+
+      <p class="bio-quote">
+        "Front-end developer and avid reader."
+      </p>
+
+      <div class="social-link-btns">
+        <a href="https://github.com/whitgunt77" class="social-link-btn" target="_blank">GitHub</a>
+        <a href="https://www.frontendmentor.io/profile/whitgunt77" class="social-link-btn" target="_blank">Frontend
+          Mentor</a>
+        <a href="https://www.linkedin.com/in/whitney-gunter" class="social-link-btn" target="_blank">LinkedIn</a>
+        <a href="https://www.twitter.com" class="social-link-btn" target="_blank">Twitter</a>
+        <a href="https://www.instagram.com" class="social-link-btn" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </main>
+  <footer class="attribution">
+    <p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Whitney</a>.</p>
+  </footer>
+</body>
+
+</html>
